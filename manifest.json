@@ -1,0 +1,9 @@
+{
+  "name": "溫書筆記庫",
+  "short_name": "溫書筆記庫",
+  "description": "自訂科目分類、整理筆記與上傳檢視 PDF 的個人溫書網站",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#2563eb"
+}
